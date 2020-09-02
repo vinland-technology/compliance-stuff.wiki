@@ -4,5 +4,5 @@ Welcome to the compliance-stuff wiki!
 
 ## Find all files without SPDX tags for license or (c)
 
-`reuse lint | sed -n '/MISSING /,/SUMMARY/p' | grep "\*" | sort -u  | sed 's,^\*[ ]*,,g'`
+`reuse lint | sed -n '/MISSING COPYRIGHT/,/SUMMARY/p' | grep "\*" | sort -u | sed 's,^\*[ ]*,,g'`
 
